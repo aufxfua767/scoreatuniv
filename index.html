@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>単位取れるか心配です</title>
+  <style>
+    :root {
+      --bg-1: #f6efe4;
+      --bg-2: #efe6d7;
+      --paper: rgba(255, 252, 247, 0.88);
+      --ink: #4e4238;
+      --line: rgba(117, 92, 68, 0.18);
+      --shadow: 0 20px 60px rgba(108, 88, 67, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      min-height: 100%;
+    }
+
+    body {
+      min-height: 100dvh;
+      display: grid;
+      place-items: center;
+      padding: clamp(14px, 3vw, 28px);
+      background:
+        radial-gradient(circle at top left, rgba(255,255,255,0.55), transparent 34%),
+        radial-gradient(circle at bottom right, rgba(255,255,255,0.35), transparent 28%),
+        linear-gradient(180deg, var(--bg-1) 0%, var(--bg-2) 100%);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif;
+    }
+
+    .sheet {
+      width: min(100%, 860px);
+      padding: clamp(20px, 4.4vw, 42px) clamp(18px, 5vw, 52px) clamp(24px, 4.8vw, 44px);
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 26px;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+    }
+
+    .sheet::before,
+    .sheet::after {
+      content: "";
+      position: absolute;
+      left: 24px;
+      right: 24px;
+      height: 1px;
+      background: linear-gradient(
+        90deg,
+        transparent 0%,
+        rgba(125, 99, 72, 0.25) 20%,
+        rgba(125, 99, 72, 0.25) 80%,
+        transparent 100%
+      );
+      pointer-events: none;
+    }
+
+    .sheet::before {
+      top: 16px;
+    }
+
+    .sheet::after {
+      bottom: 16px;
+    }
+
+    h1 {
+      margin: 0 0 clamp(10px, 2vw, 16px);
+      text-align: center;
+      font-size: clamp(24px, 5.3vw, 40px);
+      line-height: 1.25;
+      letter-spacing: 0.12em;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .author {
+      margin: 0 0 clamp(18px, 3vw, 30px);
+      text-align: right;
+      font-size: clamp(13px, 2vw, 16px);
+      letter-spacing: 0.05em;
+      opacity: 0.9;
+    }
+
+    .content {
+      font-size: clamp(14.5px, 2.18vw, 18px);
+      line-height: 1.95;
+    }
+
+    .content p {
+      margin: 0;
+      text-wrap: pretty;
+    }
+
+    .content p + p {
+      margin-top: 0.8em;
+    }
+
+    @media (max-height: 820px) {
+      .sheet {
+        padding: 18px 16px 22px;
+        border-radius: 22px;
+      }
+
+      .sheet::before,
+      .sheet::after {
+        left: 18px;
+        right: 18px;
+      }
+
+      h1 {
+        font-size: clamp(22px, 5vw, 32px);
+        margin-bottom: 8px;
+      }
+
+      .author {
+        margin-bottom: 16px;
+        font-size: 13px;
+      }
+
+      .content {
+        font-size: clamp(13.6px, 2vw, 16px);
+        line-height: 1.82;
+      }
+
+      .content p + p {
+        margin-top: 0.66em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+    <h1>単位取れるか心配です</h1>
+    <p class="author">総合政策学科2年 古川大和</p>
+    <section class="content">
+      <p>高校生には単位に親しみがなくて不安ですよね….。</p>
+      <p>てことで、自分なりの単位攻略法をシェアします！</p>
+      <p>大学は基本的にテストorレポートor出席、またはそれらを組み合わせて総合6割以上で単位がもらえます。</p>
+      <p>出席点がある授業の場合出席点はマストです。取らないと損です。</p>
+      <p>また授出席点がない授業でも授業内で話されたことがそのままテストに出てきたり、レポートに必要になったりすることが結構あります(先生側も対策をいろいろ考えてるみたいです笑)。なので、結局出席するのがアンパイです。</p>
+      <p>逆に言えば、出席＋課題提出＋テスト前の勉強ができてれば単位に関してはまず心配することはないです‼️</p>
+      <p>テストは日頃ある程度出席できている人ならば、高校の定期テスト対策程度の詰め込みができれば要領で十分単位取れます。</p>
+      <p>今の段階から心配できてる人はきっとフル単は問題なく達成できる側の人間だと思います。陰ながら、応援してます！Good luck!</p>
+    </section>
+  </main>
+</body>
+</html>
